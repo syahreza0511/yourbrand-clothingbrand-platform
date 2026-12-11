@@ -1,0 +1,505 @@
+{
+  "products": [
+    {
+      "id": "rute",
+      "name": "Kaos Rute",
+      "en": {
+        "name": "Rute Tee",
+        "description": "A boxy tee with dropped shoulders and a ribbed crew neck.",
+        "material": "Cotton jersey",
+        "fit": "Oversized"
+      },
+      "colors": [
+        {
+          "name": "Hitam",
+          "photo": 0
+        },
+        {
+          "name": "Krem",
+          "photo": 1
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 53,
+          "length": 65
+        },
+        {
+          "size": "M",
+          "width": 56,
+          "length": 68
+        },
+        {
+          "size": "L",
+          "width": 59,
+          "length": 71
+        },
+        {
+          "size": "XL",
+          "width": 62,
+          "length": 74
+        }
+      ]
+    },
+    {
+      "id": "sela",
+      "name": "Kaos Sela",
+      "en": {
+        "name": "Sela Tee",
+        "description": "An everyday tee with a small graphic and a relaxed cut.",
+        "material": "Cotton jersey",
+        "fit": "Relaxed"
+      },
+      "colors": [
+        {
+          "name": "Abu",
+          "photo": 2
+        },
+        {
+          "name": "Biru",
+          "photo": 5
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 51,
+          "length": 64
+        },
+        {
+          "size": "M",
+          "width": 54,
+          "length": 67
+        },
+        {
+          "size": "L",
+          "width": 57,
+          "length": 70
+        },
+        {
+          "size": "XL",
+          "width": 60,
+          "length": 73
+        }
+      ]
+    },
+    {
+      "id": "lapis",
+      "name": "Hoodie Lapis",
+      "en": {
+        "name": "Lapis Hoodie",
+        "description": "A zip hoodie with a roomy silhouette and two front pockets.",
+        "material": "Cotton fleece",
+        "fit": "Relaxed"
+      },
+      "colors": [
+        {
+          "name": "Lumut",
+          "photo": 3
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 55,
+          "length": 64
+        },
+        {
+          "size": "M",
+          "width": 58,
+          "length": 67
+        },
+        {
+          "size": "L",
+          "width": 61,
+          "length": 70
+        },
+        {
+          "size": "XL",
+          "width": 64,
+          "length": 73
+        }
+      ]
+    },
+    {
+      "id": "teduh",
+      "name": "Topi Teduh",
+      "en": {
+        "name": "Teduh Cap",
+        "description": "A curved-visor cap with an adjustable back strap.",
+        "material": "Cotton twill",
+        "fit": "Adjustable"
+      },
+      "colors": [
+        {
+          "name": "Hitam",
+          "photo": 4
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "Satu ukuran",
+          "width": "54–60",
+          "length": 7
+        }
+      ]
+    },
+    {
+      "id": "garis",
+      "name": "Kaos Garis",
+      "en": {
+        "name": "Garis Tee",
+        "description": "A blue tee with a horizontal chest seam and relaxed shoulders.",
+        "material": "Cotton jersey",
+        "fit": "Relaxed"
+      },
+      "colors": [
+        {
+          "name": "Biru",
+          "photo": 6
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 51,
+          "length": 65
+        },
+        {
+          "size": "M",
+          "width": 54,
+          "length": 68
+        },
+        {
+          "size": "L",
+          "width": 57,
+          "length": 71
+        },
+        {
+          "size": "XL",
+          "width": 60,
+          "length": 74
+        }
+      ]
+    },
+    {
+      "id": "pagi",
+      "name": "Kaos Pagi",
+      "en": {
+        "name": "Pagi Tee",
+        "description": "A cream crew-neck tee with a single chest patch pocket.",
+        "material": "Cotton jersey",
+        "fit": "Regular"
+      },
+      "colors": [
+        {
+          "name": "Krem",
+          "photo": 7
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 48,
+          "length": 64
+        },
+        {
+          "size": "M",
+          "width": 51,
+          "length": 67
+        },
+        {
+          "size": "L",
+          "width": 54,
+          "length": 70
+        },
+        {
+          "size": "XL",
+          "width": 57,
+          "length": 73
+        }
+      ]
+    },
+    {
+      "id": "arus",
+      "name": "Jaket Arus",
+      "en": {
+        "name": "Arus Jacket",
+        "description": "A light nylon coach jacket with snap buttons and a fold-down collar.",
+        "material": "Nylon",
+        "fit": "Relaxed"
+      },
+      "colors": [
+        {
+          "name": "Lumut",
+          "photo": 8
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 55,
+          "length": 65
+        },
+        {
+          "size": "M",
+          "width": 58,
+          "length": 68
+        },
+        {
+          "size": "L",
+          "width": 61,
+          "length": 71
+        },
+        {
+          "size": "XL",
+          "width": 64,
+          "length": 74
+        }
+      ]
+    },
+    {
+      "id": "lintas",
+      "name": "Topi Lintas",
+      "en": {
+        "name": "Lintas Cap",
+        "description": "A low-profile black cap with an adjustable back strap.",
+        "material": "Cotton ripstop",
+        "fit": "Adjustable"
+      },
+      "colors": [
+        {
+          "name": "Hitam",
+          "photo": 9
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "Satu ukuran",
+          "width": "54–61",
+          "length": 7
+        }
+      ]
+    },
+    {
+      "id": "aras",
+      "name": "Celana Aras",
+      "en": {
+        "name": "Aras Straight Pants",
+        "description": "Cream straight-leg twill pants with slanted side pockets.",
+        "material": "Cotton twill",
+        "fit": "Straight fit"
+      },
+      "colors": [
+        {
+          "name": "Krem",
+          "photo": 10
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "28",
+          "width": 74,
+          "length": 72
+        },
+        {
+          "size": "30",
+          "width": 79,
+          "length": 73
+        },
+        {
+          "size": "32",
+          "width": 84,
+          "length": 74
+        },
+        {
+          "size": "34",
+          "width": 89,
+          "length": 75
+        },
+        {
+          "size": "36",
+          "width": 94,
+          "length": 76
+        }
+      ]
+    },
+    {
+      "id": "jejak",
+      "name": "Celana Cargo Jejak",
+      "en": {
+        "name": "Jejak Cargo Pants",
+        "description": "Relaxed black cargo pants with flap pockets on both thighs.",
+        "material": "Cotton twill",
+        "fit": "Relaxed fit"
+      },
+      "colors": [
+        {
+          "name": "Hitam",
+          "photo": 11
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "28",
+          "width": 74,
+          "length": 73
+        },
+        {
+          "size": "30",
+          "width": 79,
+          "length": 74
+        },
+        {
+          "size": "32",
+          "width": 84,
+          "length": 75
+        },
+        {
+          "size": "34",
+          "width": 89,
+          "length": 76
+        },
+        {
+          "size": "36",
+          "width": 94,
+          "length": 77
+        }
+      ]
+    },
+    {
+      "id": "sumbu",
+      "name": "Jaket Sumbu",
+      "en": {
+        "name": "Sumbu Jacket",
+        "description": "A relaxed ink-blue jacket with room for layering.",
+        "material": "Nylon",
+        "fit": "Relaxed fit"
+      },
+      "colors": [
+        {
+          "name": "Biru",
+          "photo": 14
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 55,
+          "length": 66
+        },
+        {
+          "size": "M",
+          "width": 58,
+          "length": 69
+        },
+        {
+          "size": "L",
+          "width": 61,
+          "length": 72
+        },
+        {
+          "size": "XL",
+          "width": 64,
+          "length": 75
+        }
+      ]
+    },
+    {
+      "id": "sore",
+      "name": "Hoodie Sore",
+      "en": {
+        "name": "Sore Hoodie",
+        "description": "A light gray hoodie with relaxed shoulders and room through the body.",
+        "material": "Cotton fleece",
+        "fit": "Relaxed fit"
+      },
+      "colors": [
+        {
+          "name": "Abu",
+          "photo": 15
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "S",
+          "width": 54,
+          "length": 65
+        },
+        {
+          "size": "M",
+          "width": 57,
+          "length": 68
+        },
+        {
+          "size": "L",
+          "width": 60,
+          "length": 71
+        },
+        {
+          "size": "XL",
+          "width": 63,
+          "length": 74
+        }
+      ]
+    },
+    {
+      "id": "rakit",
+      "name": "Celana Rakit",
+      "en": {
+        "name": "Rakit Straight Jeans",
+        "description": "Light-wash blue jeans with a straight leg and room through the thigh.",
+        "material": "Cotton denim",
+        "fit": "Straight fit"
+      },
+      "colors": [
+        {
+          "name": "Biru",
+          "photo": 16
+        }
+      ],
+      "sizeGuide": [
+        {
+          "size": "28",
+          "width": 74,
+          "length": 72
+        },
+        {
+          "size": "30",
+          "width": 79,
+          "length": 73
+        },
+        {
+          "size": "32",
+          "width": 84,
+          "length": 74
+        },
+        {
+          "size": "34",
+          "width": 89,
+          "length": 75
+        },
+        {
+          "size": "36",
+          "width": 94,
+          "length": 76
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "ruang",
+      "name": "Ruang Gerak"
+    },
+    {
+      "id": "harian",
+      "name": "Studio Harian"
+    },
+    {
+      "id": "luar",
+      "name": "Jalur Luar"
+    }
+  ]
+}

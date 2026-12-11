@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 768 112" role="img" aria-labelledby="wordmark-title">
+  <title id="wordmark-title">YOURBRAND</title>
+  <g id="yourbrand-lettering" fill="#F0E9DA" fill-rule="evenodd">
+    <path id="letter-y-1" transform="translate(6 0)" d="M0 0H21L39 37L57 0H78L49 56V100H29V56Z"/>
+    <path id="letter-o-2" transform="translate(87 0)" d="M41.5 -1C68 -1 83 17 83 50S68 101 41.5 101S0 83 0 50S15 -1 41.5 -1ZM41.5 17C27 17 20 28 20 50S27 83 41.5 83S63 72 63 50S56 17 41.5 17Z"/>
+    <path id="letter-u-3" transform="translate(176 0)" d="M0 0H20V62C20 77 26 83 38 83S56 77 56 62V0H76V63C76 88 63 101 38 101S0 88 0 63Z"/>
+    <path id="letter-r-4" transform="translate(258 0)" d="M0 0H42C65 0 77 11 77 31C77 47 70 57 59 61L79 93L67 100H61L39 64H20V100H0ZM20 17V47H41C52 47 57 42 57 32S52 17 41 17Z"/>
+    <path id="letter-b-5" transform="translate(343 0)" d="M0 0H42C63 0 74 9 74 26C74 37 69 44 60 48C71 51 77 60 77 72C77 90 65 100 43 100H0ZM20 17V41H39C49 41 54 37 54 29S49 17 39 17ZM20 57V83H42C52 83 57 79 57 70S52 57 42 57Z"/>
+    <path id="letter-r-6" transform="translate(426 0)" d="M0 0H42C65 0 77 11 77 31C77 47 70 57 59 61L79 93L67 100H61L39 64H20V100H0ZM20 17V47H41C52 47 57 42 57 32S52 17 41 17Z"/>
+    <path id="letter-a-7" transform="translate(509 0)" d="M30 0H52L82 100H61L55 80H27L21 100H0ZM32 63H50L41 31Z"/>
+    <path id="letter-n-8" transform="translate(596 0)" d="M0 0H19L60 66V0H79V100H60L19 34V100H0Z"/>
+    <path id="letter-d-9" transform="translate(681 0)" d="M0 0H35C65 0 81 17 81 50S65 100 35 100H0ZM20 18V82H34C53 82 61 72 61 50S53 18 34 18Z"/>
+  </g>
+</svg>
