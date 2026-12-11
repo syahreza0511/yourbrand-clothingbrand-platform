@@ -1,23 +1,23 @@
 # YOURBRAND Clothing Brand Platform
 
-Prototipe storefront streetwear unisex dengan motion Molten Ink. Landing page menampilkan Hoodie Sore, foto kampanye, dan 12 produk. Buka kartu untuk mencoba detail produk, pilihan ukuran dan warna, keranjang, checkout simulasi, dan riwayat pesanan.
+A unisex streetwear storefront prototype with Molten Ink effects. The landing page features the Sore Hoodie, a campaign photograph, and 12 products. Open a product card to explore product details, choose a color and size, add items to the cart, try the simulated checkout, and view order history.
 
-## Cara membuka prototipe
+## How to open the prototype
 
-1. Clone repositori atau unduh melalui **Code → Download ZIP**, lalu ekstrak.
+1. Clone the repository or select **Code → Download ZIP** on GitHub and extract the archive.
 
    ```bash
    git clone https://github.com/syahreza0511/yourbrand-clothingbrand-platform.git
    cd yourbrand-clothingbrand-platform
    ```
 
-2. Buka `prototypes/yourbrand-molten-storefront.html` langsung di browser. Jika kamu mengunduh ZIP, buka file tersebut dari folder hasil ekstrak.
-3. Pilih **Lihat koleksi** untuk menuju grid produk. Arahkan kursor ke grid di desktop untuk mencoba *liquid reveal*, lalu buka kartu produk.
+2. Open `prototypes/yourbrand-molten-storefront.html` directly in your browser. If you downloaded the ZIP, open the file from the extracted folder.
+3. Select **Lihat koleksi** (**Explore the collection** in English) to jump to the product grid. Move your cursor across the grid on desktop to see the liquid reveal, then open a product card.
 
-Pertahankan folder `assets` dan `prototypes` pada tingkat yang sama agar foto produk bisa dimuat. Prototipe berjalan tanpa instalasi paket atau server. Efek tinta memakai WebGL dan mengikuti pengaturan *reduced motion* browser. Foto, stok, akun, dan pembayaran memakai data demo.
+Keep the `assets` and `prototypes` folders side by side so the product images can load. The prototype runs without installing packages or starting a server. The ink effects use WebGL and respect your browser's reduced motion preference. Product photos, inventory, accounts, and payments are for demonstration.
 
-## Aset dan atribusi
+## Assets and attribution
 
-- `assets/yourbrand/molten-collection/` berisi 12 foto produk PNG transparan.
-- `assets/yourbrand/` juga memuat wordmark YOURBRAND dalam SVG dan PNG, versi hitam aspal dan krem tulang.
-- Motion diadaptasi dari [source resmi Molten Ink Template v3](https://kedhar-components.pages.dev/source/molten-ink-template.zip), karya Kedhareswer Naidu dengan lisensi MIT. Pemberitahuan lisensi tercantum di dalam file HTML prototipe.
+- `assets/yourbrand/molten-collection/` contains 12 transparent PNG product images.
+- `assets/yourbrand/` also contains the YOURBRAND wordmark in SVG and PNG, in asphalt black and bone cream.
+- The motion effects are adapted from the [official Molten Ink Template v3 source](https://kedhar-components.pages.dev/source/molten-ink-template.zip) by Kedhareswer Naidu, released under the MIT License. The license notice is included in the prototype HTML.
